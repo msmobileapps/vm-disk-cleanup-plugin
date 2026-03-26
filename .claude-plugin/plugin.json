@@ -1,0 +1,9 @@
+{
+  "name": "vm-disk-cleanup",
+  "version": "0.2.0",
+  "description": "Diagnose and recover from Cowork VM disk-full (ENOSPC) errors. Covers all failure modes: mid-session ENOSPC, sessions that won't start (useradd failed), Mac disk explosion from task output files, and routine maintenance. Includes cozempic integration.",
+  "author": {
+    "name": "Michal Shatz"
+  },
+  "keywords": ["disk", "cleanup", "maintenance", "vm", "cowork", "ENOSPC", "sessiondata"]
+}
